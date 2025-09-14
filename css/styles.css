@@ -1,0 +1,36 @@
+/* Estilos para la aplicación del gimnasio */
+
+.container {
+    flex: 1;
+    background-color: #f5f5f5;
+}
+
+.header {
+    padding: 20px;
+    align-items: center;
+    background-color: #da0202;
+    padding-top: 60px;
+    padding-bottom: 30px;
+}
+
+.welcome-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+.content {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.image-box {
+    width: 45%;
+    height: 150px;
+    background-color: white;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
